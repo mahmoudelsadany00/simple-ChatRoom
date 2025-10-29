@@ -1,4 +1,4 @@
-# Simple Chatroom - Distributed Systems Assignment 04
+# Simple Chatroom 
 
 A simple distributed chatroom application using Go RPC.
 
@@ -10,4 +10,6 @@ A simple distributed chatroom application using Go RPC.
 - Support for multiple concurrent clients
 - Clean exit handling (Ctrl+C or "exit" command)
 
-## Project Structure
+## Demo Video
+[Watch the application in action](https://screenrec.com/share/1NjQ052dFZ)
+
